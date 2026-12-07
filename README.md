@@ -4,19 +4,29 @@ Nix package for [Ardia](https://ardia.dev), built from upstream's Linux
 release tarball. A scheduled workflow checks for a new release every six
 hours, builds it, and commits the bump; it also refreshes `nixpkgs`.
 
-Upstream ships Linux builds only in some nightlies, so the package tracks the
-newest release of any kind that carries `Ardia-*-linux-x64.tar.xz`.
+Two channels are tracked, each pinned to the newest upstream release that
+carries `Ardia-*-linux-x64.tar.xz`:
+
+| Package         | Channel                                    |
+| --------------- | ------------------------------------------ |
+| `ardia-stable`  | newest non-prerelease                      |
+| `ardia-nightly` | newest `v*` prerelease (engine builds skipped) |
+
+`ardia` and `default` are `ardia-stable`.
 
 ## Use
 
 ```nix
 inputs.ardia.url = "github:Yucklys/ardia-flake";
-# then: inputs.ardia.packages.x86_64-linux.ardia
+# then: inputs.ardia.packages.x86_64-linux.ardia-stable
+#   or: inputs.ardia.packages.x86_64-linux.ardia-nightly
 # or:   nixpkgs.overlays = [ inputs.ardia.overlays.default ];
+#       (provides pkgs.ardia-stable, pkgs.ardia-nightly, pkgs.ardia)
 ```
 
 ```sh
-nix run github:Yucklys/ardia-flake
+nix run github:Yucklys/ardia-flake                # stable
+nix run github:Yucklys/ardia-flake#ardia-nightly
 ```
 
 ## Sandbox
@@ -40,6 +50,6 @@ saved as `/etc/apparmor.d/ardia-nix` and loaded with
 ## Update by hand
 
 ```sh
-./update.sh        # rewrites sources.json, prints the new version if any
-nix build .#ardia
+./update.sh        # rewrites sources.json, prints `<channel> <version>` per bump
+nix build .#ardia-stable .#ardia-nightly
 ```

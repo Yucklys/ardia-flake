@@ -38,10 +38,12 @@
   vulkan-loader,
   wayland,
   xdg-utils,
+  # Release channel from sources.json: "stable" or "nightly".
+  channel ? "stable",
 }:
 
 let
-  sources = lib.importJSON ./sources.json;
+  sources = (lib.importJSON ./sources.json).${channel};
 
   # Libraries Chromium opens with dlopen at runtime rather than linking, so
   # autoPatchelf cannot see them from the ELF headers.

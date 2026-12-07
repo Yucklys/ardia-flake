@@ -24,7 +24,7 @@ jobs:
         id: ardia
         env:
           GH_TOKEN: ${{ github.token }}
-        run: echo "version=$(./update.sh)" >> "$GITHUB_OUTPUT"
+        run: echo "version=$(./update.sh | paste -sd, - | sed 's/,/, /g')" >> "$GITHUB_OUTPUT"
 
       - name: Update nixpkgs
         run: nix flake update
@@ -40,7 +40,7 @@ jobs:
 
       - name: Build
         if: steps.diff.outputs.changed == 'true'
-        run: nix build .#ardia --print-build-logs
+        run: nix build .#ardia-stable .#ardia-nightly --print-build-logs
 
       - name: Commit
         if: steps.diff.outputs.changed == 'true'

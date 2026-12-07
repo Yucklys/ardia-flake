@@ -1,5 +1,12 @@
 {
-  "version": "0.2.51-nightly.2",
-  "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.51-nightly.2/Ardia-0.2.51-nightly.2-linux-x64.tar.xz",
-  "hash": "sha256-id9SajW8ke9qX09nobvgl9LoQAXZDMtAAgUkMxFOG/8="
+  "stable": {
+    "version": "0.2.50",
+    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.50/Ardia-0.2.50-linux-x64.tar.xz",
+    "hash": "sha256-5EJE0V28sL66nktWx2EpZMersTHIv8hc2+YkJQui8oM="
+  },
+  "nightly": {
+    "version": "0.2.51-nightly.2",
+    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.51-nightly.2/Ardia-0.2.51-nightly.2-linux-x64.tar.xz",
+    "hash": "sha256-id9SajW8ke9qX09nobvgl9LoQAXZDMtAAgUkMxFOG/8="
+  }
 }
