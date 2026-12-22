@@ -5,8 +5,8 @@
     "hash": "sha256-4M1yNt8sD7l8dYoaj7iMvvC+ZBjNgBy5sTSSNGqbRBQ="
   },
   "nightly": {
-    "version": "0.2.53-nightly.3",
-    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.53-nightly.3/Ardia-0.2.53-nightly.3-linux-x64.tar.xz",
-    "hash": "sha256-4/mw3hIqQgHQjDfvTp3KaVm70/ol83x/GfrSZU/N5nM="
+    "version": "0.2.53-nightly.4",
+    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.53-nightly.4/Ardia-0.2.53-nightly.4-linux-x64.tar.xz",
+    "hash": "sha256-u3RvCvvcrg5U7GmSobJTnoKvrrTagu34hhK7VGm5vlQ="
   }
 }
