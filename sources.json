@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "0.2.52",
-    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.52/Ardia-0.2.52-linux-x64.tar.xz",
-    "hash": "sha256-4M1yNt8sD7l8dYoaj7iMvvC+ZBjNgBy5sTSSNGqbRBQ="
+    "version": "0.2.53",
+    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.53/Ardia-0.2.53-linux-x64.tar.xz",
+    "hash": "sha256-1944bdIwe3tQ7J9yBwx21yuGcF1dnwBlFDqJ8e+y69k="
   },
   "nightly": {
     "version": "0.2.53-nightly.9",
